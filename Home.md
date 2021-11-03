@@ -1,3 +1,7 @@
 Welcome to the faang wiki!
 
 This repository will have solutions for interview questions asked in FAANG and their explanation.
+
+# Table of contents
+
+### 1. Sum of two numbers
